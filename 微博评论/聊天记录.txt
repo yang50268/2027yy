@@ -1,0 +1,4 @@
+下载源码程序后，请先解压，请先解压，请先解压，重要的事情强调三遍，解压后是一个源码程序的文件夹，然后用编译器打开整个文件夹，而不是打开一个单一的代码 (py) 文件，打开方式: 编译器左上角 File (文件)→Open（打开）然后选择整个文件夹，配置python环境，具体教程：https://blog.csdn.net/qq_51464080/article/details/128673094
+
+必看！！我都用二级标题了，下面这个视频是很重要的，会节省你的时间
+Pycharm配置python运行环境：https://www.bilibili.com/video/BV1BC4y1u7cd/
